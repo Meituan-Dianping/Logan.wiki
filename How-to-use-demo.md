@@ -42,6 +42,7 @@ Server Demo是后台日志解析服务，配合测试iOS、Android的日志上�
 
 - `npm install`
 - `node server.js`
+
 出现`Logan demo server listening on port 3000!`信息，表示服务启动成功。
 
-日志解析成功后，在Example/Logan-Server目录中可以看到log-demo.txt文件。
+日志解析成功后，在Example/Logan-Server目录中可以看到解析后的日志文件log-demo.txt。
