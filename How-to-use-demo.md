@@ -37,7 +37,7 @@
 
 ## Server Demo
 
-Server Demo是后台日志解析服务，配合测试iOS、Android的日志上报功能。
+Server Demo主要功能是接收日志，解析日志，配合测试客户端的日志上报功能。
 进入Example/Logan-Server目录后，请依次执行以下二条命令：
 
 - `npm install`
